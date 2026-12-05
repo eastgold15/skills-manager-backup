@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f1e31ffe-b51c-43f4-a5b3-6f5b152c133b",
+  "path": "obsidian-bases",
+  "path_key": "obsidian-bases",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/obsidian-bases",
+    "branch": null
+  }
+}

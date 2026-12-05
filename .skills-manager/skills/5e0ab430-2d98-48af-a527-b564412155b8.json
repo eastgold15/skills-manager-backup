@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e0ab430-2d98-48af-a527-b564412155b8",
+  "path": "db-to-typebox",
+  "path_key": "db-to-typebox",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/db-to-typebox",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "9359028b-81ef-43db-ab41-d17e248e95d5",
+  "path": "omarchy-diagnose-crash",
+  "path_key": "omarchy-diagnose-crash",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "omarchy-diagnose-crash",
+    "branch": null
+  }
+}

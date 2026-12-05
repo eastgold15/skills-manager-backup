@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c4895cbb-be46-4ed2-9427-96593ea44ec9",
+  "path": "drizzle-orm-ecosystem-and-extensions",
+  "path_key": "drizzle-orm-ecosystem-and-extensions",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/drizzle-orm-ecosystem-and-extensions",
+    "branch": null
+  }
+}

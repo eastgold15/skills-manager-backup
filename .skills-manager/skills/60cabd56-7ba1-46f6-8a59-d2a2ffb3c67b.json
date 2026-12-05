@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "60cabd56-7ba1-46f6-8a59-d2a2ffb3c67b",
+  "path": "manage-skills",
+  "path_key": "manage-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "manage-skills",
+    "branch": null
+  }
+}

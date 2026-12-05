@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c306bdaa-d818-4b16-8ae9-d3e823013d90",
+  "path": "email-and-password-best-practices",
+  "path_key": "email-and-password-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/better-auth/emailAndPassword",
+    "branch": null
+  }
+}

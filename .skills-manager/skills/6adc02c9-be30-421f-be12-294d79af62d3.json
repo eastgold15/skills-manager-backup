@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6adc02c9-be30-421f-be12-294d79af62d3",
+  "path": "threejs-interaction",
+  "path_key": "threejs-interaction",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/threejs-interaction",
+    "branch": null
+  }
+}

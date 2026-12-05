@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2947ad82-3e7d-4204-a1b3-2399c5ab64c6",
+  "path": "drizzle-orm-queries-and-sql",
+  "path_key": "drizzle-orm-queries-and-sql",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/drizzle-orm-queries-and-sql",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ed788f98-e344-4af5-b0eb-7994283e95ff",
+  "path": "shadcn",
+  "path_key": "shadcn",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "shadcn",
+    "branch": null
+  }
+}

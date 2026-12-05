@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8e96e052-8b19-4856-b6e0-82afb30c5611",
+  "path": "bun",
+  "path_key": "bun",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/bun",
+    "branch": null
+  }
+}
