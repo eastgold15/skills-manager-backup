@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d3e43ce1-2dce-4ff2-9101-59aee72079f9",
+  "path": "formself",
+  "path_key": "formself",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

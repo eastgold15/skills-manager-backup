@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c7845605-ba8a-4275-ae17-17d1a38525c1",
+  "path": "create-skill",
+  "path_key": "create-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

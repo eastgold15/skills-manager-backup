@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5fbbd00c-14e8-4b24-abd1-897f5ac78c61",
+  "path": "vercel-react-best-practices",
+  "path_key": "vercel-react-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

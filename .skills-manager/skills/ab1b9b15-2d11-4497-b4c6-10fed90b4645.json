@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ab1b9b15-2d11-4497-b4c6-10fed90b4645",
+  "path": "create-auth-skill",
+  "path_key": "create-auth-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

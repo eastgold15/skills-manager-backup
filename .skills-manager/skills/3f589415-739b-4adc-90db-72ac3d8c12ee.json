@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3f589415-739b-4adc-90db-72ac3d8c12ee",
+  "path": "opentui",
+  "path_key": "opentui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

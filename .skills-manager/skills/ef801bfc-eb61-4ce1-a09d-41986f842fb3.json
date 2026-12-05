@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ef801bfc-eb61-4ce1-a09d-41986f842fb3",
+  "path": "ponytail",
+  "path_key": "ponytail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

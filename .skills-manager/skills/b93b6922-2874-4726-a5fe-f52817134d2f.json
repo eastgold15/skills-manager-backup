@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b93b6922-2874-4726-a5fe-f52817134d2f",
+  "path": "rust-rule",
+  "path_key": "rust-rule",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

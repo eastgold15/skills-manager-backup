@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "47a96ce1-ec49-4565-97ee-035f4043e783",
+  "path": "byted-web-search",
+  "path_key": "byted-web-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

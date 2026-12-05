@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "673c7538-c7e2-492e-891d-3c9dc4561e69",
+  "path": "omarchy-make-plugin",
+  "path_key": "omarchy-make-plugin",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

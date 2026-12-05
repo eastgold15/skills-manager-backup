@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "00d51987-3fa2-4269-a759-9cd15c5b2672",
+  "path": "jingjiang-theme",
+  "path_key": "jingjiang-theme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

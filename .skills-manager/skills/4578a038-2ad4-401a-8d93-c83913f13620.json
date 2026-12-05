@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4578a038-2ad4-401a-8d93-c83913f13620",
+  "path": "npm-publish",
+  "path_key": "npm-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "local",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

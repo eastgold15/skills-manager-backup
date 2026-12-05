@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "17880736-e115-48d8-8d99-22086b3c1d52",
+  "path": "modern-web-guidance",
+  "path_key": "modern-web-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
