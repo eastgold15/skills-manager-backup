@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3536c100-0541-449b-a8f8-9c91ebc0e81e",
+  "path": "elysiajs",
+  "path_key": "elysiajs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/elysiajs",
+    "branch": null
+  }
+}

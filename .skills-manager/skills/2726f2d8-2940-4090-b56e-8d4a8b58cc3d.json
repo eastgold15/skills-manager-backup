@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "2726f2d8-2940-4090-b56e-8d4a8b58cc3d",
+  "path": "threejs-geometry",
+  "path_key": "threejs-geometry",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/threejs-geometry",
+    "branch": null
+  }
+}
