@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "81cd729d-e916-4c2a-86e5-91ba2fb33404",
+  "path": "dev-rule",
+  "path_key": "dev-rule",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/dev-rule",
+    "branch": null
+  }
+}

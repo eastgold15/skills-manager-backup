@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "78cd454b-49e6-4279-86c2-8cd76ecd5156",
+  "path": "slidev-2",
+  "path_key": "slidev-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/slidev-2",
+    "branch": null
+  }
+}

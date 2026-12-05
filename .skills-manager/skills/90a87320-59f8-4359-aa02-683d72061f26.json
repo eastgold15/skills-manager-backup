@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "90a87320-59f8-4359-aa02-683d72061f26",
+  "path": "opentui",
+  "path_key": "opentui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/opentui",
+    "branch": null
+  }
+}

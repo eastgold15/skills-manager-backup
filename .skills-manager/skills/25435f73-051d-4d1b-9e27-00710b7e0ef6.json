@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "25435f73-051d-4d1b-9e27-00710b7e0ef6",
+  "path": "threejs-shaders",
+  "path_key": "threejs-shaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/threejs-shaders",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b9eb97de-cab6-49ef-85b8-15c430a18071",
+  "path": "drizzle-orm-drivers-and-runtimes",
+  "path_key": "drizzle-orm-drivers-and-runtimes",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/drizzle-orm-drivers-and-runtimes",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b0205d06-9a13-41cf-909e-8e723cc10442",
+  "path": "ponytail",
+  "path_key": "ponytail",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "ponytail",
+    "branch": null
+  }
+}

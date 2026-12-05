@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c145cbbd-5b6c-4ea7-9d61-5ae2276773bf",
+  "path": "vercel-react-best-practices",
+  "path_key": "vercel-react-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vercel-react-best-practices",
+    "branch": null
+  }
+}

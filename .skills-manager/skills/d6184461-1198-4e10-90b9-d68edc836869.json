@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d6184461-1198-4e10-90b9-d68edc836869",
+  "path": "bailian-web-search",
+  "path_key": "bailian-web-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "bailian-web-search",
+    "branch": null
+  }
+}

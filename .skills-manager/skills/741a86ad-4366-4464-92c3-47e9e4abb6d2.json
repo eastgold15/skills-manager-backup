@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "741a86ad-4366-4464-92c3-47e9e4abb6d2",
+  "path": "claude-rules",
+  "path_key": "claude-rules",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "claude-rules",
+    "branch": null
+  }
+}

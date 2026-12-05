@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "72cfd177-6fbd-46c7-b1a6-70a50ec35552",
+  "path": "organization-best-practices",
+  "path_key": "organization-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/better-auth/organization",
+    "branch": null
+  }
+}

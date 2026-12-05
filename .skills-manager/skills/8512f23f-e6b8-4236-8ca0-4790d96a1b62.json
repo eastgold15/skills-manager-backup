@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8512f23f-e6b8-4236-8ca0-4790d96a1b62",
+  "path": "threejs-postprocessing",
+  "path_key": "threejs-postprocessing",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/threejs-postprocessing",
+    "branch": null
+  }
+}

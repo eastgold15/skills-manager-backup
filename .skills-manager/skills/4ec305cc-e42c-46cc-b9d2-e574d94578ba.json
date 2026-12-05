@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4ec305cc-e42c-46cc-b9d2-e574d94578ba",
+  "path": "neverthrow",
+  "path_key": "neverthrow",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/neverthrow",
+    "branch": null
+  }
+}

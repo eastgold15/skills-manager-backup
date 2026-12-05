@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4d310c06-bd3a-4c9a-ab88-372e2303a477",
+  "path": "create-project",
+  "path_key": "create-project",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/create-project",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "4214ee4c-16fa-4566-8ef5-91df30485512",
+  "path": "omarchy-dev-preset",
+  "path_key": "omarchy-dev-preset",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "omarchy-dev-preset",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "28bb604c-b188-4527-b2bb-b019d910759c",
+  "path": "jingjiang-theme",
+  "path_key": "jingjiang-theme",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "jingjiang-theme",
+    "branch": null
+  }
+}

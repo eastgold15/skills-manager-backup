@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "10ce24ed-c6c4-47c9-880a-e5ce28ce4138",
+  "path": "ast-grep",
+  "path_key": "ast-grep",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/ast-grep",
+    "branch": null
+  }
+}

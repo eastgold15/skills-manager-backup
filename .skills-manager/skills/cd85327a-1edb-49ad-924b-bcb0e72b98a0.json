@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "cd85327a-1edb-49ad-924b-bcb0e72b98a0",
+  "path": "rust-rule",
+  "path_key": "rust-rule",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/rust-rule",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "d8f63def-daca-46d1-be25-e204ed1d4e39",
+  "path": "codegraph",
+  "path_key": "codegraph",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/codegraph",
+    "branch": null
+  }
+}

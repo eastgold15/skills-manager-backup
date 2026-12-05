@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "89611c84-6949-4459-a449-013e266bf411",
+  "path": "brainstorming",
+  "path_key": "brainstorming",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/brainstorming",
+    "branch": null
+  }
+}

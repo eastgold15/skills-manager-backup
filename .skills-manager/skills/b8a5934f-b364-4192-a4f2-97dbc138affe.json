@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "b8a5934f-b364-4192-a4f2-97dbc138affe",
+  "path": "modern-web-guidance",
+  "path_key": "modern-web-guidance",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "modern-web-guidance",
+    "branch": null
+  }
+}

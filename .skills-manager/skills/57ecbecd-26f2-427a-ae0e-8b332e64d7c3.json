@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "57ecbecd-26f2-427a-ae0e-8b332e64d7c3",
+  "path": "omarchy-make-app",
+  "path_key": "omarchy-make-app",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "omarchy-make-app",
+    "branch": null
+  }
+}

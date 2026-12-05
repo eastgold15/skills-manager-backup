@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "5e20642c-f65a-46ea-819a-d4d0be1ace26",
+  "path": "npm-publish",
+  "path_key": "npm-publish",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "npm-publish",
+    "branch": null
+  }
+}

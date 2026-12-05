@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8f7764f3-98b2-4879-ae13-231edfe69b47",
+  "path": "threejs-loaders",
+  "path_key": "threejs-loaders",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/threejs-loaders",
+    "branch": null
+  }
+}

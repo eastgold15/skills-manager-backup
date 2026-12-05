@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "166d0ca9-896c-495d-967e-3461efac3476",
+  "path": "two-factor-authentication-best-practices",
+  "path_key": "two-factor-authentication-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/better-auth/twoFactor",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f37adc86-0bd7-4886-b93d-94b83920f603",
+  "path": "frontend-design",
+  "path_key": "frontend-design",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/frontend-design",
+    "branch": null
+  }
+}

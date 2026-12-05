@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "71c0c340-1d4c-48c9-8df7-b94a376f0e7b",
+  "path": "react-component-encapsulation",
+  "path_key": "react-component-encapsulation",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/react-component/component",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "c2ca160d-33ba-46a6-9e80-e3552d184262",
+  "path": "byted-web-search",
+  "path_key": "byted-web-search",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "byted-web-search",
+    "branch": null
+  }
+}

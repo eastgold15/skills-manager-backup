@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "7a843ea9-60a3-4842-8aa6-ff007c43ad99",
+  "path": "pptx",
+  "path_key": "pptx",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/pptx",
+    "branch": null
+  }
+}

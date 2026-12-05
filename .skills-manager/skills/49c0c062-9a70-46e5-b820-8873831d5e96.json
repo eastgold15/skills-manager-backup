@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "49c0c062-9a70-46e5-b820-8873831d5e96",
+  "path": "code-generation-skill",
+  "path_key": "code-generation-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/code-generation",
+    "branch": null
+  }
+}

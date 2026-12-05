@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f472916a-dd70-4ac8-a4b2-335cca3124e4",
+  "path": "drizzle-stack",
+  "path_key": "drizzle-stack",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/drizzle-stack",
+    "branch": null
+  }
+}

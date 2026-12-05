@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "ce906327-a519-423f-a50a-c60127d619e6",
+  "path": "find-skills",
+  "path_key": "find-skills",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/find-skills-2",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "813d6b21-d16d-4a65-bf3e-85dd532f3c06",
+  "path": "create-auth-skill",
+  "path_key": "create-auth-skill",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/create-auth-skill",
+    "branch": null
+  }
+}

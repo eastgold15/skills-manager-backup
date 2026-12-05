@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "380661c8-e87d-437c-986d-681f518a6086",
+  "path": "git-commit",
+  "path_key": "git-commit",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/git-commit",
+    "branch": null
+  }
+}

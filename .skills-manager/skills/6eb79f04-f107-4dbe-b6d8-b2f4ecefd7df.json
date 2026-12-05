@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "6eb79f04-f107-4dbe-b6d8-b2f4ecefd7df",
+  "path": "tailwind-design-system",
+  "path_key": "tailwind-design-system",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/tailwind-design-system",
+    "branch": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "a6873d93-0668-4e30-82c1-518b50addc29",
+  "path": "context7-mcp",
+  "path_key": "context7-mcp",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "context7-mcp",
+    "branch": null
+  }
+}

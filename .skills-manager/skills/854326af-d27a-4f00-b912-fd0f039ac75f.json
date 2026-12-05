@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "854326af-d27a-4f00-b912-fd0f039ac75f",
+  "path": "drizzle-orm-overview-and-setup",
+  "path_key": "drizzle-orm-overview-and-setup",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/eastgold15/vanguard-marketplace",
+    "subpath": "vanguard-marketplace/drizzle-orm-overview-and-setup",
+    "branch": null
+  }
+}
