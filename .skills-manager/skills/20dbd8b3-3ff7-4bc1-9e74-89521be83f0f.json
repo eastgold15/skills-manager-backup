@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "20dbd8b3-3ff7-4bc1-9e74-89521be83f0f",
+  "path": "pdf",
+  "path_key": "pdf",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "anthropics/skills/pdf",
+    "subpath": "skills/pdf",
+    "branch": null
+  }
+}
