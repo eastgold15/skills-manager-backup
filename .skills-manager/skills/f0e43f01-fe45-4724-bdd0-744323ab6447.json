@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "f0e43f01-fe45-4724-bdd0-744323ab6447",
+  "path": "slidev-2",
+  "path_key": "slidev-2",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "slidevjs/slidev/slidev",
+    "subpath": "skills/slidev",
+    "branch": null
+  }
+}
