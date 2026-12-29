@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "8b5592ea-9592-43ee-8e57-b4d596e1b213",
+  "path": "openui",
+  "path_key": "openui",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "thesysdev/skills/openui",
+    "subpath": "skills/openui",
+    "branch": null
+  }
+}
