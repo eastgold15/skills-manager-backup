@@ -9,6 +9,7 @@
     "type": "skillssh",
     "ref": "slidevjs/slidev/slidev",
     "subpath": "skills/slidev",
-    "branch": null
+    "branch": null,
+    "revision": "dd05e1d93e4fd1aa23ff68714f25886abac92be2"
   }
 }

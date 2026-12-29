@@ -9,6 +9,7 @@
     "type": "git",
     "ref": "https://github.com/eastgold15/vanguard-marketplace",
     "subpath": "vanguard-marketplace/find-skills-2",
-    "branch": null
+    "branch": null,
+    "revision": "205bbf515ab7db5363500d4966fa755c6bbfb1b7"
   }
 }
