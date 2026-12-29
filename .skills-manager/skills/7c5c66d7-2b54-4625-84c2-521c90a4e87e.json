@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "skill_id": "7c5c66d7-2b54-4625-84c2-521c90a4e87e",
+  "path": "elysiajs",
+  "path_key": "elysiajs",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "skillssh",
+    "ref": "elysiajs/skills/elysiajs",
+    "subpath": "elysia",
+    "branch": null,
+    "revision": "1466d85aa4f2a0fec91f71311e65bbfa91aa7dc5"
+  }
+}
